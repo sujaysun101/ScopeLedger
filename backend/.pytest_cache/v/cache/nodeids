@@ -1,0 +1,6 @@
+[
+  "tests/test_scopeledger.py::test_golden_report_math",
+  "tests/test_scopeledger.py::test_healthz",
+  "tests/test_scopeledger.py::test_provenance_is_required_and_exclusive",
+  "tests/test_scopeledger.py::test_report_before_export_is_a_clean_404"
+]
